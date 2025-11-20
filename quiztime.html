@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuizTime : Questions</title>
+    <link rel="stylesheet" href="quiztime.css" />
+    <script src="quiztime.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="quiztime-home-page">
+      <div class="logo-container">
+        <img src="./images/small.png" alt="small" />
+        <span class="volume"><i class="ri-volume-up-fill"></i></span>
+      </div>
+      <div class="question-num-container">
+        <span class="question-num"></span>
+      </div>
+      <div class="question-container">
+        <p class="question"></p>
+      </div>
+      <div class="timer-container">
+        <span class="timer">00</span>
+      </div>
+      <div class="options-container">
+        <div class="options"></div>
+        <div class="options"></div>
+        <div class="options"></div>
+        <div class="options"></div>
+      </div>
+      <div class="next-container">
+        <span class="next">Next <i class="ri-arrow-right-s-line"></i></span>
+      </div>
+      <section class="audio">
+        <audio class="correct-audio" src="./images/correct-156911.mp3"></audio>
+        <audio class="wrong-audio" src="./images/friction_new.wav"></audio>
+      </section>
+    </main>
+  </body>
+</html>
